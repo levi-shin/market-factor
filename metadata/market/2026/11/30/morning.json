@@ -2,9 +2,9 @@
   "date": "2026-11-30",
   "domain": "market",
   "analysisType": "morning",
-  "generatedAt": "2026-11-30T12:39:52.765425+09:00",
+  "generatedAt": "2026-11-30T13:54:30.725833+09:00",
   "analysisVersion": "0.1",
   "promptVersion": "market-analysis-0.1",
-  "model": "gemini-3.5-flash-lite",
+  "model": "gpt-6-luna",
   "status": "published"
 }
