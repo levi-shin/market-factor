@@ -1426,8 +1426,9 @@ def get_itemized_ai_analysis(market_data_text, portfolio_text, oil_prices_text, 
     # 반환값: (reasons_dict, model_used) 튜플. 실패 시 (None, None).
     # model_used는 metadata에 "실제로 어떤 모델이 이 분석을 생성했는지" 남기기 위함.
     api_key = clean_str(os.environ.get("GEMINI_API_KEY", ""))
-    if not api_key:
-        logger.error("❌ ERROR: GEMINI_API_KEY 환경 변수가 없습니다.")
+    openai_key = clean_str(os.environ.get("OPENAI_API_KEY", ""))
+    if not api_key and not openai_key:
+        logger.error("❌ ERROR: GEMINI_API_KEY / OPENAI_API_KEY 환경 변수가 없습니다.")
         return None, None
 
     # news_list는 이제 [{"title":..., "url":..., "publishedAt":...}, ...] 형태.
@@ -1444,7 +1445,8 @@ def get_itemized_ai_analysis(market_data_text, portfolio_text, oil_prices_text, 
         else:
             portfolio_news_lines.append(f"• {name} ({sym}): (검색된 개별 뉴스 없음)")
     portfolio_news_text = "\n".join(portfolio_news_lines)
-    logger.info(f"Gemini 모델 후보 순서: {GEMINI_MODEL_FALLBACKS}")
+    if api_key:
+        logger.info(f"Gemini 모델 후보 순서: {GEMINI_MODEL_FALLBACKS}")
 
     # 실행 시각에 따라 "지금 어느 장이 끝난 상태인지"가 달라진다.
     # 아침(07:30 KST)은 미국장 마감 직후, 장마감(16:00 KST)은 국내장 마감 직후.
@@ -1505,6 +1507,23 @@ SPCX는 2026-06-12 나스닥 상장 완료(비상장이라 하지 말 것).
 뉴스:
 {news_text}
 """
+    # 일간도 GPT-6 Luna 우선. 키가 없거나 실패하면 아래 Gemini 경로로 내려간다.
+    if openai_key:
+        parsed, model = call_openai_json(
+            [
+                {"role": "system", "content": "시장 브리핑 분석가. 출력은 JSON 객체 하나만."},
+                {"role": "user", "content": prompt},
+            ],
+            timeout=OPENAI_HTTP_TIMEOUT,
+            context_label=f"Daily-GPT({analysis_type})",
+        )
+        if parsed:
+            return parsed, model
+        logger.warning("일간 GPT 실패 - Gemini 폴백 시도")
+
+    if not api_key:
+        return None, None
+
     gen_cfg = {
         "thinkingConfig": {"thinkingLevel": "low"},
         # fence/잘림 파싱 실패를 줄이기 위해 JSON MIME 강제
