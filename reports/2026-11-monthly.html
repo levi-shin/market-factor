@@ -1,0 +1,190 @@
+<!DOCTYPE html>
+<html lang="ko"><head><meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>월간 마켓 리포트 · 2026-11-02 ~ 2026-11-30</title>
+<script src="https://cdn.jsdelivr.net/npm/chart.js"></script>
+<style>
+  * { box-sizing: border-box; }
+  body { margin:0; background:#0b1120; color:#e2e8f0; font-family:'Pretendard',-apple-system,'Malgun Gothic',sans-serif; -webkit-font-smoothing:antialiased; }
+  .num { font-variant-numeric: tabular-nums; }
+  .wrap { max-width:720px; margin:0 auto; padding:0 20px 60px; }
+  .hero { padding:56px 0 40px; border-bottom:1px solid #1e293b; }
+  .hero .eyebrow { color:#64748b; font-size:13px; margin-bottom:10px; }
+  .hero .headline { font-size:34px; font-weight:800; line-height:1.3; letter-spacing:-0.5px; color:#f8fafc; }
+  section { padding:36px 0; border-bottom:1px solid #1e293b; }
+  section:last-of-type { border-bottom:none; }
+  h2 { font-size:15px; font-weight:700; color:#f1f5f9; margin:0 0 20px; }
+  h3 { font-size:12px; font-weight:600; color:#64748b; margin:24px 0 10px; }
+  h3:first-of-type { margin-top:0; }
+  table { width:100%; border-collapse:collapse; font-size:13.5px; }
+  th { text-align:right; color:#475569; font-weight:500; font-size:11px; padding:0 0 8px; }
+  th:first-child { text-align:left; }
+  td { padding:9px 0; border-top:1px solid #1e293b; }
+  td:not(:first-child) { text-align:right; }
+  .label { color:#cbd5e1; }
+  .up { color:#4ade80; } .down { color:#f87171; } .flat { color:#94a3b8; } .muted { color:#64748b; }
+  .issue p { font-size:14.5px; line-height:1.85; color:#cbd5e1; margin:0; white-space:pre-line; }
+  .event { padding:14px 0; border-top:1px solid #1e293b; }
+  .event:first-of-type { border-top:none; }
+  .event .name { font-size:14px; color:#f1f5f9; font-weight:600; }
+  .event .impact { font-size:13.5px; color:#cbd5e1; margin-top:6px; line-height:1.7; }
+  .event .impact.empty { color:#475569; font-size:12.5px; }
+  .holiday-note { background:#131b2e; border:1px solid #1e293b; border-radius:10px; padding:12px 16px; font-size:13px; color:#cbd5e1; margin-bottom:22px; }
+  .chart-box { height:180px; margin-top:4px; }
+  footer { padding:28px 0 8px; }
+  footer p { font-size:11.5px; color:#475569; line-height:1.6; margin:0 0 14px; }
+  footer a { color:#38bdf8; text-decoration:none; font-size:13px; }
+</style></head>
+<body><div class="wrap">
+  <div class="hero">
+    <div class="eyebrow">월간 마켓 리포트 · 2026-11-02 ~ 2026-11-30</div>
+    <div class="headline">이번 달은 엔비디아가 -26.46%로 가장 크게 흔들렸습니다</div>
+  </div>
+  <section>
+    <h2>📈 이번 달 흐름</h2>
+    <h3>거시 · 자원 · 금리</h3>
+    <table><tr><th>지표</th><th>이번 달</th><th>전월 대비</th></tr><tr>
+          <td class="label">WTI</td>
+          <td class="num">$100.56 → $83.65
+            <span class="down">(-16.82%)</span></td>
+          <td class="num down">-19.28%</td>
+        </tr><tr>
+          <td class="label">국제 금</td>
+          <td class="num">$3,915.5 → $3,685.4
+            <span class="down">(-5.88%)</span></td>
+          <td class="num down">-7.81%</td>
+        </tr><tr>
+          <td class="label">코스피</td>
+          <td class="num">5,859.1 → 5,221.2
+            <span class="down">(-10.89%)</span></td>
+          <td class="num down">-8.89%</td>
+        </tr><tr>
+          <td class="label">나스닥</td>
+          <td class="num">25,437.0 → 24,129.5
+            <span class="down">(-5.14%)</span></td>
+          <td class="num down">-7.85%</td>
+        </tr><tr>
+          <td class="label">미국 기준금리</td>
+          <td class="num">4.00% → 4.00%
+            <span class="flat">(+0.00%p)</span></td>
+          <td class="num flat">+0.00%p</td>
+        </tr><tr>
+          <td class="label">한국 기준금리</td>
+          <td class="num">3.00% → 3.25%
+            <span class="up">(+8.33%p)</span></td>
+          <td class="num up">+8.33%p</td>
+        </tr><tr>
+          <td class="label">미 국채금리(10Y)</td>
+          <td class="num">4.93% → 4.94%
+            <span class="up">(+0.14%p)</span></td>
+          <td class="num down">-1.06%p</td>
+        </tr><tr>
+          <td class="label">한국 국채금리(10Y)</td>
+          <td class="num">4.04% → 3.84%
+            <span class="down">(-5.00%p)</span></td>
+          <td class="num down">-4.19%p</td>
+        </tr></table>
+    <h3>보유 · 관심 종목</h3>
+    <table><tr><th>종목</th><th>이번 달</th><th>전월 대비</th></tr><tr>
+          <td class="label">엔비디아</td>
+          <td class="num">$204.64 → $150.49
+            <span class="down">(-26.46%)</span></td>
+          <td class="num down">-29.57%</td>
+        </tr><tr>
+          <td class="label">애플</td>
+          <td class="num">$344.63 → $358.54
+            <span class="up">(+4.04%)</span></td>
+          <td class="num up">+2.76%</td>
+        </tr><tr>
+          <td class="label">테슬라</td>
+          <td class="num">$399.81 → $400.00
+            <span class="up">(+0.05%)</span></td>
+          <td class="num down">-0.82%</td>
+        </tr><tr>
+          <td class="label">삼성전자</td>
+          <td class="num">228,500.00원 → 190,400.00원
+            <span class="down">(-16.67%)</span></td>
+          <td class="num down">-14.04%</td>
+        </tr><tr>
+          <td class="label">마이크로소프트</td>
+          <td class="num">$521.91 → $492.85
+            <span class="down">(-5.57%)</span></td>
+          <td class="num down">-7.03%</td>
+        </tr><tr>
+          <td class="label">스페이스X(SPCX)</td>
+          <td class="num">$134.72 → $133.59
+            <span class="down">(-0.84%)</span></td>
+          <td class="num down">-7.16%</td>
+        </tr><tr>
+          <td class="label">로보틱스&AI ETF(BOTZ)</td>
+          <td class="num">$32.22 → $30.26
+            <span class="down">(-6.08%)</span></td>
+          <td class="num down">-9.46%</td>
+        </tr></table>
+    <h3>심리지수 (공포·탐욕)</h3>
+    <div class="chart-box"><canvas id="fearGreedChart"></canvas></div>
+    <p style="font-size:13px; color:#cbd5e1; margin-top:12px;">
+      이번 달 평균 <strong style="color:#f1f5f9;">25점</strong>
+    </p>
+  </section>
+  <section class="issue">
+    <h2>🔍 이번 달 이슈 분석</h2>
+    <p>이번 달에는 AI 성장 기대에 대한 재평가가 국내외 기술주 변동성을 키웠다. AI 쇼크 이후 데이터센터 관련주가 급락했다는 보도가 나온 반면, 엔비디아 관련 호재에는 국내 반도체·로봇주가 반응하며 지수도 급반등하는 등 시장은 AI 투자 수익화와 기대 수준을 번갈아 따졌다. 여기에 젠슨 황의 거취를 둘러싼 보도와 실적 발표에서의 리더십 불확실성이 겹치면서, 시장은 단순한 수요 성장뿐 아니라 경영 연속성과 대중국 사업 여건까지 위험 요인으로 반영했다. 이 재평가는 AI 반도체와 데이터센터 밸류체인의 위험 선호에 직접 닿았으며, 엔비디아와 삼성전자에는 실적 기대와 불확실성이 함께 작용하고 BOTZ에는 AI·로봇 종목 전반의 동반 변동성으로 연결된다.
+
+한국은행은 기준금리를 인상했지만 한국 국채 장기금리는 낮아졌고, 미국 기준금리와 장기금리는 대체로 유지됐다. 동시에 원유와 금 가격이 모두 하락해 원자재발 물가 압력은 완화되는 신호를 보였지만, 국내 정책금리 인상은 차입 비용과 내수 여건에 대한 경계 요인으로 작용할 수 있어 시장은 물가와 성장의 균형을 다시 점검했다. 이처럼 단기 정책금리와 장기금리, 원자재 가격이 서로 다른 신호를 주면 주식 밸류에이션과 원화 자산의 위험 평가가 민감해질 수 있으며, 국내 대형주인 삼성전자와 변동성이 큰 기술·로봇 자산인 엔비디아·BOTZ에도 할인율 및 투자심리 경로로 영향을 준다.
+
+스페이스X와 테슬라의 합병을 연내 합의하는 방안이 추진된다는 보도가 나왔고, 스페이스X의 우주 데이터센터에 전력 시스템을 공급한다는 소식도 전해졌다. 합병 가능성은 두 기업의 사업 결합 시너지뿐 아니라 지배구조, 자금 조달, 기업가치 산정의 불확실성을 동시에 부각해 시장의 관심을 끌 수 있다. 우주 데이터센터 소식은 발사·통신 사업을 넘어 컴퓨팅 인프라와 전력 수요로 스페이스X의 사업 범위가 확장될 가능성을 보여주며, SPCX와 테슬라에는 합병 진행 여부와 투자 부담이, BOTZ에는 AI 인프라 및 자동화 테마의 파급이 각각 연결된다.</p>
+  </section>
+  <section>
+    <h2>📆 차월 체크</h2>
+    <div class="holiday-note">🗓️ 차월 국내 증시 휴장일: <strong>12/25(금), 12/31(목)</strong></div>
+    
+        <div class="event">
+          <div class="name" style="color:#475569;">엔비디아</div>
+          <div class="impact empty">확인된 예정 이벤트 없음</div>
+        </div>
+        <div class="event">
+          <div class="name" style="color:#475569;">애플</div>
+          <div class="impact empty">확인된 예정 이벤트 없음</div>
+        </div>
+        <div class="event">
+          <div class="name" >테슬라</div>
+          <div class="impact">스페이스X와 테슬라의 합병을 연내 합의하는 방안이 추진된다는 보도가 있어, 차월 중 합의 여부나 후속 발표가 확인될 수 있다. 실제 합의가 나오면 사업 결합 구조와 자금 조달 조건이 테슬라의 기업가치 평가에 반영될 수 있다. 시장은 합병 시너지뿐 아니라 지배구조와 투자 부담을 함께 살필 가능성이 크며, 발표 시점과 조건에 따라 관련 종목의 변동성이 커질 수 있다.</div>
+        </div>
+        <div class="event">
+          <div class="name" >삼성전자</div>
+          <div class="impact">삼성전자 노조가 사측에 내년 임단협 교섭을 요구했고 교섭 절차가 본격화됐다는 보도가 나왔다. 구체적인 교섭 일정은 확인되지 않았지만 차월에도 협상 진행 상황이 주요 노사 일정으로 다뤄질 수 있다. 임금·성과 보상과 노사 갈등의 전개는 비용 및 생산 안정성에 대한 평가를 통해 주가에 닿을 수 있으며, 협상 과정의 불확실성이 수급 변동 요인이 될 수 있다.</div>
+        </div>
+        <div class="event">
+          <div class="name" style="color:#475569;">마이크로소프트</div>
+          <div class="impact empty">확인된 예정 이벤트 없음</div>
+        </div>
+        <div class="event">
+          <div class="name" >스페이스X(SPCX)</div>
+          <div class="impact">스페이스X와 테슬라의 합병을 연내 합의하는 방안이 추진된다는 보도가 있어, 차월 중 합의 여부와 거래 조건 관련 발표가 나오는지 확인할 필요가 있다. 합의가 구체화되면 지분 구조와 자금 조달, 두 회사의 사업 결합 방식이 SPCX의 가치 평가에 직접 반영될 수 있다. 시장의 해석 축은 우주·AI 인프라 시너지와 거래 실행 가능성의 균형이며, 관련 보도에 따라 수급과 변동성이 확대될 수 있다.</div>
+        </div>
+        <div class="event">
+          <div class="name" style="color:#475569;">로보틱스&AI ETF(BOTZ)</div>
+          <div class="impact empty">확인된 예정 이벤트 없음</div>
+        </div>
+  </section>
+  <footer>
+    <p>※ 차월 체크는 수집된 뉴스·공식 캘린더 기준의 일정과, 그 일정이 주가에 닿는 경로(선반영·변동성·수급·섹터 파급 등)를 함께 적습니다. 매수·매도 조언은 포함하지 않습니다.</p>
+    <p><a href="../">← 마켓 팩터 대시보드</a></p>
+  </footer>
+</div>
+<script>
+  const ctx = document.getElementById('fearGreedChart').getContext('2d');
+  new Chart(ctx, {
+    type: 'line',
+    data: { labels: ["월", "화", "수", "목", "금", "월", "화", "수", "목", "금", "월", "화", "수", "목", "금", "월", "화", "수", "목", "금", "월"], datasets: [{
+      data: [26, 23, 19, 27, 20, 22, 32, 33, 37, 40, 39, 31, 25, 27, 19, 10, 17, 18, 15, 15, 25], borderColor: '#38bdf8', backgroundColor: '#38bdf822',
+      borderWidth: 2.5, fill: true, tension: 0.3, pointRadius: 4,
+      pointBackgroundColor: (c) => { const v = c.raw; if (v>=75) return '#22c55e'; if (v>=55) return '#4ade80'; if (v>=45) return '#eab308'; if (v>=25) return '#f97316'; return '#ef4444'; },
+      pointBorderColor: '#0b1120', pointBorderWidth: 2
+    }]},
+    options: { responsive:true, maintainAspectRatio:false, plugins:{legend:{display:false}},
+      scales: { y: {min:0,max:100,grid:{color:'#1e293b'},ticks:{color:'#64748b',stepSize:25}}, x:{grid:{display:false},ticks:{color:'#64748b'}} } }
+  });
+</script>
+</body></html>

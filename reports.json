@@ -1,5 +1,14 @@
 [
   {
+    "type": "monthly",
+    "id": "2026-11-monthly",
+    "path": "reports/2026-11-monthly.html",
+    "title": "월간 마켓 리포트",
+    "dateRange": "2026-11-02 ~ 2026-11-30",
+    "headline": "이번 달은 엔비디아가 -26.46%로 가장 크게 흔들렸습니다",
+    "generatedAt": "2026-12-01T20:05:38.199856+09:00"
+  },
+  {
     "type": "weekly",
     "id": "2026-W48",
     "path": "reports/2026-W48.html",
