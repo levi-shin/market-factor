@@ -1,0 +1,10 @@
+{
+  "date": "2026-12-02",
+  "domain": "market",
+  "analysisType": "morning",
+  "generatedAt": "2026-12-02T07:40:58.632473+09:00",
+  "analysisVersion": "0.1",
+  "promptVersion": "market-analysis-0.1",
+  "model": "gpt-6-luna",
+  "status": "published"
+}

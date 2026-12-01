@@ -1,0 +1,48 @@
+{
+  "date": "2026-12-02",
+  "domain": "market",
+  "sources": [
+    {
+      "id": "evidence-001",
+      "title": "AI주 반등에 나스닥100 1.7%↑…美 국채금리 5% 돌파 [월가 업&다운]",
+      "url": "https://www.hankyung.com/article/202612023179i",
+      "publishedAt": "Wed, 02 Dec 2026 06:30:47 +0900",
+      "source": "한국경제"
+    },
+    {
+      "id": "evidence-002",
+      "title": "\"찐반등 맞나\"…삼전닉스 바라보는 개미 '조마조마' [분석+]",
+      "url": "https://www.hankyung.com/article/2026120129496",
+      "publishedAt": "Wed, 02 Dec 2026 06:30:09 +0900",
+      "source": "한국경제"
+    },
+    {
+      "id": "evidence-003",
+      "title": "\"추세 반등 시작?\"…삼전닉스 4일 연속 상승에 투심 '꿈틀' [분석+]",
+      "url": "https://www.hankyung.com/article/2026120123066",
+      "publishedAt": "Wed, 02 Dec 2026 06:30:04 +0900",
+      "source": "한국경제"
+    },
+    {
+      "id": "evidence-004",
+      "title": "[속보] 미국 AI칩 랠리…필라델피아 반도체 지수 + 4.71%",
+      "url": "https://www.hankyung.com/article/2026120231707",
+      "publishedAt": "Wed, 02 Dec 2026 06:15:43 +0900",
+      "source": "한국경제"
+    },
+    {
+      "id": "evidence-005",
+      "title": "[속보] AI주 반등에 상승…나스닥 1.33%↑·S&P500 3거래일 연속 랠리",
+      "url": "https://www.hankyung.com/article/2026120231617",
+      "publishedAt": "Wed, 02 Dec 2026 06:06:05 +0900",
+      "source": "한국경제"
+    },
+    {
+      "id": "evidence-006",
+      "title": "마이크론 PER 4배·샌디스크 3배…월가의 메모리주 저가 매수론 [월가 업&다운]",
+      "url": "https://www.hankyung.com/article/202612012989i",
+      "publishedAt": "Tue, 01 Dec 2026 22:37:20 +0900",
+      "source": "한국경제"
+    }
+  ]
+}
