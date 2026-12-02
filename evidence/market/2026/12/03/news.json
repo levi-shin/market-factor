@@ -1,0 +1,48 @@
+{
+  "date": "2026-12-03",
+  "domain": "market",
+  "sources": [
+    {
+      "id": "evidence-001",
+      "title": "일주일 만에 61% 폭등한 주가…다시 불붙은 '자진 상폐설'",
+      "url": "https://www.hankyung.com/article/2026120254271",
+      "publishedAt": "Thu, 03 Dec 2026 06:01:57 +0900",
+      "source": "한국경제"
+    },
+    {
+      "id": "evidence-002",
+      "title": "영유아 보육료 지원액 6% 늘린다",
+      "url": "https://www.hankyung.com/article/2026120258861",
+      "publishedAt": "Thu, 03 Dec 2026 03:08:07 +0900",
+      "source": "한국경제"
+    },
+    {
+      "id": "evidence-003",
+      "title": "기술주 대안으로 떠오른 암젠…웰스파고, 추가 상승 전망[월가 업&다운]",
+      "url": "https://www.hankyung.com/article/202612025786i",
+      "publishedAt": "Wed, 02 Dec 2026 22:03:19 +0900",
+      "source": "한국경제"
+    },
+    {
+      "id": "evidence-004",
+      "title": "이번엔 절대 안 팔겠다는 개미들…\"태원이형 말이 맞았다\" [분석+]",
+      "url": "https://www.hankyung.com/article/2026120251666",
+      "publishedAt": "Wed, 02 Dec 2026 22:00:03 +0900",
+      "source": "한국경제"
+    },
+    {
+      "id": "evidence-005",
+      "title": "'주가 누르기 방지법' 국회 통과…PBR 0.8배 미만 상장사 겨냥",
+      "url": "https://www.hankyung.com/article/2026120257737",
+      "publishedAt": "Wed, 02 Dec 2026 21:45:40 +0900",
+      "source": "한국경제"
+    },
+    {
+      "id": "evidence-006",
+      "title": "반도체발 AI 네트워크주 충격…아스테라랩스 10% 급락 [월가 업&다운]",
+      "url": "https://www.hankyung.com/article/202612025763i",
+      "publishedAt": "Wed, 02 Dec 2026 21:39:09 +0900",
+      "source": "한국경제"
+    }
+  ]
+}
