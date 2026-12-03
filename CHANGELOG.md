@@ -8,6 +8,20 @@
 
 ---
 
+## [0.8.28] - 2026-12-03
+
+아침 Slack이 **하루 두 번** 가던 문제를 고쳤습니다.
+
+### 원인
+
+첫 아침 브리핑 이후에도 국내 코스피가 Yahoo 정체(전일과 동일) + 네이버와 괴리면
+`is_published_morning_kr_stale`이 재수집을 트리거하는데, 그때도 `send_notification=true`로
+Slack을 다시 보냈습니다. (2026-12-03: 07:37 발송 후 09:16 stale 재실행으로 재발송)
+
+### 변경
+
+- stale 재수집은 유지하되 **Slack은 생략** (`resolve_auto_session` → `(session, notify)`)
+
 ## [0.8.27] - 2026-11-30
 
 일간 브리핑 AI도 **GPT-6 Luna**를 우선 쓰도록 바꿨습니다. 실패하거나 키가 없으면 기존 Gemini 경로로 내려갑니다.

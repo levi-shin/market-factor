@@ -3341,11 +3341,14 @@ AUTO_SESSION_WINDOWS = {
 
 
 def resolve_auto_session(now=None):
-    """지금 실행해야 할 세션을 반환. 없으면 None.
+    """지금 실행해야 할 세션을 반환. 없으면 (None, False).
 
-    창 안이면서 아직 그날 성공 기록이 없는 세션만 고른다.
-    아침과 장마감 창은 겹치지 않으므로 하나만 선택된다.
-    예외: 아침이 published여도 국내 시세가 전일 복제·네이버와 괴리면 재실행.
+    반환: (session, send_notification)
+    - 창 안이면서 아직 그날 성공 기록이 없는 세션만 고른다.
+    - 아침과 장마감 창은 겹치지 않으므로 하나만 선택된다.
+    - 예외: 아침이 published여도 국내 시세가 전일 복제·네이버와 괴리면
+      재수집한다. 이 경우 Slack은 이미 보냈으므로 send_notification=False.
+      (2026-12-03: 07:37 첫 알림 후 09:16 stale 재실행이 Slack을 또 보냄)
     """
     now = now or now_kst()
     weekday = now.weekday()
@@ -3357,11 +3360,15 @@ def resolve_auto_session(now=None):
             continue
         if is_analysis_already_published(session):
             if session == "morning" and is_published_morning_kr_stale():
-                return session
+                logger.info(
+                    "아침 published지만 국내 시세 stale → 재수집만 수행 (Slack 생략)"
+                )
+                return session, False
             logger.info(f"{session} 세션은 오늘 이미 완료됨")
             continue
-        return session
-    return None
+        # 아침만 Slack. 장마감은 데이터 갱신만.
+        return session, (session == "morning")
+    return None, False
 
 
 def _texts_from_briefing_record(record):
@@ -3808,12 +3815,12 @@ def main():
 
     if args.mode == "auto":
         # auto는 중복 방지가 기본 동작이라 --skip-if-done이 필요 없다.
-        session = resolve_auto_session()
+        session, notify = resolve_auto_session()
         if session is None:
             logger.info("지금 실행할 세션이 없습니다 (시간대 밖이거나 오늘 이미 완료).")
             return {"statusCode": 200, "body": "Nothing to do"}
-        logger.info(f"auto 판별 결과: {session} 세션 실행")
-        result = lambda_handler({"send_notification": session == "morning"}, None)
+        logger.info(f"auto 판별 결과: {session} 세션 실행 (알림={notify})")
+        result = lambda_handler({"send_notification": notify}, None)
         logger.info(f"실행 완료: {result}")
         return result
 
