@@ -1,0 +1,48 @@
+{
+  "date": "2026-12-05",
+  "domain": "market",
+  "sources": [
+    {
+      "id": "evidence-001",
+      "title": "\"35살은 왜 지원 안 해줘요\"…청년 혜택에 분통 터진 이유 [김익환의 부처 핸즈업]",
+      "url": "https://www.hankyung.com/article/202612051169i",
+      "publishedAt": "Sat, 05 Dec 2026 11:14:53 +0900",
+      "source": "한국경제"
+    },
+    {
+      "id": "evidence-002",
+      "title": "美 금리 결정에 '네마녀의 날'까지..증시 반등 가를 10일[다음주 주요변수 미리보기]",
+      "url": "https://www.hankyung.com/article/202612040847i",
+      "publishedAt": "Sat, 05 Dec 2026 11:00:05 +0900",
+      "source": "한국경제"
+    },
+    {
+      "id": "evidence-003",
+      "title": "\"반토막 났어요\"…비트코인 58%가 손실권",
+      "url": "https://www.hankyung.com/article/2026120510887",
+      "publishedAt": "Sat, 05 Dec 2026 09:13:22 +0900",
+      "source": "한국경제"
+    },
+    {
+      "id": "evidence-004",
+      "title": "\"딸에게 아파트 물려주려 했는데\"…재건축 앞두고 무슨 일이",
+      "url": "https://www.hankyung.com/article/202612037131i",
+      "publishedAt": "Sat, 05 Dec 2026 09:00:09 +0900",
+      "source": "한국경제"
+    },
+    {
+      "id": "evidence-005",
+      "title": "오픈AI가 망친 반등+젠슨 다시 사임?…\"AI, 터지는 게 아니라 꺼진다\" [김현석의 월스트리트나우]",
+      "url": "https://www.hankyung.com/article/202612051052i",
+      "publishedAt": "Sat, 05 Dec 2026 08:34:27 +0900",
+      "source": "한국경제"
+    },
+    {
+      "id": "evidence-006",
+      "title": "美 공장 지으려다 中 허가에 막혀…SK하이닉스, 뉴욕 투자 철회 보도",
+      "url": "https://www.hankyung.com/article/2026120510407",
+      "publishedAt": "Sat, 05 Dec 2026 08:15:26 +0900",
+      "source": "한국경제"
+    }
+  ]
+}
