@@ -1,0 +1,48 @@
+{
+  "date": "2026-12-08",
+  "domain": "market",
+  "sources": [
+    {
+      "id": "evidence-001",
+      "title": "기술주 투매 극단적 수준…\"지금이 바닥\" 반등 베팅도 [월가 업&다운]",
+      "url": "https://www.hankyung.com/article/202612085336i",
+      "publishedAt": "Tue, 08 Dec 2026 06:48:14 +0900",
+      "source": "한국경제"
+    },
+    {
+      "id": "evidence-002",
+      "title": "테슬라·스페이스X 합병 무산에 주가 급락…기업가치 이견 못 좁혀",
+      "url": "https://www.hankyung.com/article/2026120853347",
+      "publishedAt": "Tue, 08 Dec 2026 06:47:38 +0900",
+      "source": "한국경제"
+    },
+    {
+      "id": "evidence-003",
+      "title": "李 업은 자본시장대전환위 활동 개시…지주사 줄줄이 급등 [종목+]",
+      "url": "https://www.hankyung.com/article/2026120742846",
+      "publishedAt": "Tue, 08 Dec 2026 06:30:02 +0900",
+      "source": "한국경제"
+    },
+    {
+      "id": "evidence-004",
+      "title": "급등, 급등, 또 급등…외국인 꽂힌 '소보로' 뭐길래",
+      "url": "https://www.hankyung.com/article/2026120749601",
+      "publishedAt": "Tue, 08 Dec 2026 06:00:06 +0900",
+      "source": "한국경제"
+    },
+    {
+      "id": "evidence-005",
+      "title": "테슬라 10%·엔비디아 5% 급락…AI 투자심리 흔들 [월가 업&다운]",
+      "url": "https://www.hankyung.com/article/202612085257i",
+      "publishedAt": "Tue, 08 Dec 2026 01:52:15 +0900",
+      "source": "한국경제"
+    },
+    {
+      "id": "evidence-006",
+      "title": "머스크의 '빅딜' 무산…테슬라 주가 11% 급락 [월가 업&다운]",
+      "url": "https://www.hankyung.com/article/202612085245i",
+      "publishedAt": "Tue, 08 Dec 2026 00:59:48 +0900",
+      "source": "한국경제"
+    }
+  ]
+}
