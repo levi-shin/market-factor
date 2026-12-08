@@ -1,0 +1,48 @@
+{
+  "date": "2026-12-09",
+  "domain": "market",
+  "sources": [
+    {
+      "id": "evidence-001",
+      "title": "美 금리 인상 '카운트다운'…연말 증시 주도주는 [당신이 알아야 할 7가지]",
+      "url": "https://www.hankyung.com/article/202612097935i",
+      "publishedAt": "Wed, 09 Dec 2026 07:42:06 +0900",
+      "source": "한국경제"
+    },
+    {
+      "id": "evidence-002",
+      "title": "\"삼성바이오, 유상증자·6공장 착공 지연 반영…목표가↓\"-KB",
+      "url": "https://www.hankyung.com/article/2026120979546",
+      "publishedAt": "Wed, 09 Dec 2026 07:39:16 +0900",
+      "source": "한국경제"
+    },
+    {
+      "id": "evidence-003",
+      "title": "50% 관세에도 美 수입 1위…부진했던 철강주 '꿈틀'",
+      "url": "https://www.hankyung.com/article/202612087021i",
+      "publishedAt": "Wed, 09 Dec 2026 07:30:05 +0900",
+      "source": "한국경제"
+    },
+    {
+      "id": "evidence-004",
+      "title": "\"코나아이, 지역화폐 예산 확대에 내년 결제대금 24조원 전망\"",
+      "url": "https://www.hankyung.com/article/2026120979146",
+      "publishedAt": "Wed, 09 Dec 2026 07:29:39 +0900",
+      "source": "한국경제"
+    },
+    {
+      "id": "evidence-005",
+      "title": "기술주 반등에 주요지수 동반 상승…AI 소프트웨어·보안↑ [뉴욕증시 브리핑]",
+      "url": "https://www.hankyung.com/article/2026120979026",
+      "publishedAt": "Wed, 09 Dec 2026 07:07:01 +0900",
+      "source": "한국경제"
+    },
+    {
+      "id": "evidence-006",
+      "title": "하향세 타는 국제 유가…내년 전망과 수혜주·피해주는",
+      "url": "https://www.hankyung.com/article/202612087067i",
+      "publishedAt": "Wed, 09 Dec 2026 07:00:09 +0900",
+      "source": "한국경제"
+    }
+  ]
+}
