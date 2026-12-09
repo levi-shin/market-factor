@@ -1,0 +1,48 @@
+{
+  "date": "2026-12-10",
+  "domain": "market",
+  "sources": [
+    {
+      "id": "evidence-001",
+      "title": "엔비디아, 분기보고서 지연 일단락…美 정부, 내부통제 조사 본격화",
+      "url": "https://www.hankyung.com/article/202612100591i",
+      "publishedAt": "Thu, 10 Dec 2026 07:18:03 +0900",
+      "source": "한국경제"
+    },
+    {
+      "id": "evidence-002",
+      "title": "美 금리 인상에도 워시 발언에 낙폭 만회…반도체지수 3.29%↑ [뉴욕증시 브리핑]",
+      "url": "https://www.hankyung.com/article/2026121005576",
+      "publishedAt": "Thu, 10 Dec 2026 07:03:13 +0900",
+      "source": "한국경제"
+    },
+    {
+      "id": "evidence-003",
+      "title": "한 달 앞으로 다가온 CES…선투자할 만한 종목 꼽아보니",
+      "url": "https://www.hankyung.com/article/202612099740i",
+      "publishedAt": "Thu, 10 Dec 2026 07:00:15 +0900",
+      "source": "한국경제"
+    },
+    {
+      "id": "evidence-004",
+      "title": "연일 급등하는 지주사株…'주가누르기 방지법' 속 트로이 목마는?",
+      "url": "https://www.hankyung.com/article/202612099357i",
+      "publishedAt": "Thu, 10 Dec 2026 07:00:12 +0900",
+      "source": "한국경제"
+    },
+    {
+      "id": "evidence-005",
+      "title": "12일 내내 올랐다…주가 57% 뛴 '뜻밖의 수혜주' [종목+]",
+      "url": "https://www.hankyung.com/article/2026120995996",
+      "publishedAt": "Thu, 10 Dec 2026 06:30:09 +0900",
+      "source": "한국경제"
+    },
+    {
+      "id": "evidence-006",
+      "title": "삼성전자 19조 빅딜 소식에…3분 만에 상한가 찍은 '이 회사' [종목+]",
+      "url": "https://www.hankyung.com/article/2026120996096",
+      "publishedAt": "Thu, 10 Dec 2026 06:30:04 +0900",
+      "source": "한국경제"
+    }
+  ]
+}
