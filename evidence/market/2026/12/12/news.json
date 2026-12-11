@@ -1,0 +1,48 @@
+{
+  "date": "2026-12-12",
+  "domain": "market",
+  "sources": [
+    {
+      "id": "evidence-001",
+      "title": "국내 ETF 1200개 육박하는데…퇴직연금 장기투자 상품은 여전히 부족",
+      "url": "https://www.hankyung.com/article/202612113772i",
+      "publishedAt": "Sat, 12 Dec 2026 08:00:06 +0900",
+      "source": "한국경제"
+    },
+    {
+      "id": "evidence-002",
+      "title": "삼전·네이버 대신 쓸어 담았다…고수들이 픽한 ○○○ [액티브 ETF로 보는 최신 트렌드]",
+      "url": "https://www.hankyung.com/article/202612115131i",
+      "publishedAt": "Sat, 12 Dec 2026 08:00:01 +0900",
+      "source": "한국경제"
+    },
+    {
+      "id": "evidence-003",
+      "title": "기술주 반발 매수 속 혼조 마감…나스닥 1.1%↑ [뉴욕증시 브리핑]",
+      "url": "https://www.hankyung.com/article/2026121255377",
+      "publishedAt": "Sat, 12 Dec 2026 07:53:10 +0900",
+      "source": "한국경제"
+    },
+    {
+      "id": "evidence-004",
+      "title": "\"원전주 충분히 떨어졌다\"…투자전략 다시 짜보니",
+      "url": "https://www.hankyung.com/article/202612114710i",
+      "publishedAt": "Sat, 12 Dec 2026 07:00:12 +0900",
+      "source": "한국경제"
+    },
+    {
+      "id": "evidence-005",
+      "title": "한국 수도권 경제집중 OECD 1위…지방 낙후에 GDP 8% 삭제",
+      "url": "https://www.hankyung.com/article/202612114928i",
+      "publishedAt": "Sat, 12 Dec 2026 07:00:06 +0900",
+      "source": "한국경제"
+    },
+    {
+      "id": "evidence-006",
+      "title": "국제유가 6% 급락…수요 둔화에 중동 공급 확대 겹쳐",
+      "url": "https://www.hankyung.com/article/202612125431i",
+      "publishedAt": "Sat, 12 Dec 2026 00:29:39 +0900",
+      "source": "한국경제"
+    }
+  ]
+}
