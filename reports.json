@@ -1,6 +1,15 @@
 [
   {
     "type": "weekly",
+    "id": "2026-W50",
+    "path": "reports/2026-W50.html",
+    "title": "주간 마켓 리포트",
+    "dateRange": "2026-12-07 ~ 2026-12-11",
+    "headline": "이번 주는 테슬라가 -15.29%로 가장 크게 흔들렸습니다",
+    "generatedAt": "2026-12-12T20:57:19.312433+09:00"
+  },
+  {
+    "type": "weekly",
     "id": "2026-W49",
     "path": "reports/2026-W49.html",
     "title": "주간 마켓 리포트",
