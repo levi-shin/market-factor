@@ -8,6 +8,21 @@
 
 ---
 
+## [0.8.29] - 2026-12-14
+
+아침 Slack이 **하루 종일 안 오는** 경우를 대비한 구조 경로를 추가했습니다.
+
+### 배경
+
+2026-12-14: `Daily Briefing` schedule이 슬롯 0회로 전면 누락.
+창을 촘촘히 깔아도 GitHub `schedule` 전면 미발화는 막지 못함.
+
+### 변경
+
+- `--mode rescue-morning`: 아침 unpublished면 Slack 경고 후 아침 브리핑 실행
+- `rescue-morning.yml`: 외부 크론이 때릴 `workflow_dispatch` + 백업 schedule
+- README에 외부 크론(`workflow_dispatch`) 호출 예시 추가
+
 ## [0.8.28] - 2026-12-03
 
 아침 Slack이 **하루 두 번** 가던 문제를 고쳤습니다.
