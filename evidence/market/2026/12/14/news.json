@@ -1,0 +1,48 @@
+{
+  "date": "2026-12-14",
+  "domain": "market",
+  "sources": [
+    {
+      "id": "evidence-001",
+      "title": "한 달 새 20% 오른 달바글로벌...증권가 \"내년 1분기 영업익 500억 돌파 전망\"",
+      "url": "https://www.hankyung.com/article/202612148441i",
+      "publishedAt": "Mon, 14 Dec 2026 16:10:56 +0900",
+      "source": "한국경제"
+    },
+    {
+      "id": "evidence-002",
+      "title": "커버드콜 ETF 커지자…\"코스피 V자 반등 어렵다\"",
+      "url": "https://www.hankyung.com/article/202612148887i",
+      "publishedAt": "Mon, 14 Dec 2026 16:09:14 +0900",
+      "source": "한국경제"
+    },
+    {
+      "id": "evidence-003",
+      "title": "[포토] 코스피 5130선 안착…코스닥 3.71% 급등",
+      "url": "https://www.hankyung.com/article/202612148932i",
+      "publishedAt": "Mon, 14 Dec 2026 16:06:01 +0900",
+      "source": "한국경제"
+    },
+    {
+      "id": "evidence-004",
+      "title": "[마감시황] 외인 '팔자'에도 코스피 1.32% 상승…코스닥 3.71%↑",
+      "url": "https://www.hankyung.com/article/202612148802i",
+      "publishedAt": "Mon, 14 Dec 2026 16:02:59 +0900",
+      "source": "한국경제"
+    },
+    {
+      "id": "evidence-005",
+      "title": "라온피플, AI 에이전트 '하이펜 데스크톱' 출시",
+      "url": "https://www.hankyung.com/article/2026121488916",
+      "publishedAt": "Mon, 14 Dec 2026 15:54:33 +0900",
+      "source": "한국경제"
+    },
+    {
+      "id": "evidence-006",
+      "title": "주가누르기방지법 통과···저PBR 상장사 오너들이 당장 점검해야 할 4가지",
+      "url": "https://www.hankyung.com/article/202612114370i",
+      "publishedAt": "Mon, 14 Dec 2026 15:51:08 +0900",
+      "source": "한국경제"
+    }
+  ]
+}
