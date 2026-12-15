@@ -1,0 +1,48 @@
+{
+  "date": "2026-12-16",
+  "domain": "market",
+  "sources": [
+    {
+      "id": "evidence-001",
+      "title": "다우지수, 올해 상승분 다 내놨다…엔비디아 연중 최저 [뉴욕증시 브리핑]",
+      "url": "https://www.hankyung.com/article/2026121623946",
+      "publishedAt": "Wed, 16 Dec 2026 07:11:29 +0900",
+      "source": "한국경제"
+    },
+    {
+      "id": "evidence-002",
+      "title": "또 롤러코스피…버핏·린치·소로스가 국장 종목 고른다면",
+      "url": "https://www.hankyung.com/article/202612151682i",
+      "publishedAt": "Wed, 16 Dec 2026 07:00:03 +0900",
+      "source": "한국경제"
+    },
+    {
+      "id": "evidence-003",
+      "title": "다우·나스닥, 올해 상승분 다 날렸다…엔비디아는 연중 최저가[월가 업&다운]",
+      "url": "https://www.hankyung.com/article/202612162391i",
+      "publishedAt": "Wed, 16 Dec 2026 06:54:34 +0900",
+      "source": "한국경제"
+    },
+    {
+      "id": "evidence-004",
+      "title": "'따뜻한 겨울이 독이 됐다'…하루 만에 10% 급락한 기업 [종목+]",
+      "url": "https://www.hankyung.com/article/2026121520266",
+      "publishedAt": "Wed, 16 Dec 2026 06:30:06 +0900",
+      "source": "한국경제"
+    },
+    {
+      "id": "evidence-005",
+      "title": "JP모간, 내년 S&P500 목표치 8200→7700…월가 낙관론 후퇴 [월가 업&다운]",
+      "url": "https://www.hankyung.com/article/202612162298i",
+      "publishedAt": "Wed, 16 Dec 2026 05:07:24 +0900",
+      "source": "한국경제"
+    },
+    {
+      "id": "evidence-006",
+      "title": "뉴욕연은 총재 “AI發 인플레 장기화…내년 추가 금리 인상 필요”",
+      "url": "https://www.hankyung.com/article/202612162296i",
+      "publishedAt": "Wed, 16 Dec 2026 04:53:47 +0900",
+      "source": "한국경제"
+    }
+  ]
+}
