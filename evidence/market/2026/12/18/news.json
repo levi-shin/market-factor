@@ -1,0 +1,48 @@
+{
+  "date": "2026-12-18",
+  "domain": "market",
+  "sources": [
+    {
+      "id": "evidence-001",
+      "title": "피클·뮤즈 돌풍에 AI 수혜주 바뀐다…HBM 다음은 서버D램·CPU",
+      "url": "https://www.hankyung.com/article/202612188074i",
+      "publishedAt": "Fri, 18 Dec 2026 09:42:23 +0900",
+      "source": "한국경제"
+    },
+    {
+      "id": "evidence-002",
+      "title": "\"삼전닉스 20% 이상 오를 것\"…전문가가 손절 만류한 까닭",
+      "url": "https://www.hankyung.com/article/2026121880497",
+      "publishedAt": "Fri, 18 Dec 2026 09:38:57 +0900",
+      "source": "한국경제"
+    },
+    {
+      "id": "evidence-003",
+      "title": "바닥 찾고 산타 랠리? 이중 바닥(Double Bottom)을 읽는 두 시각 [김현석의 퀵브리프]",
+      "url": "https://www.hankyung.com/article/202612188031i",
+      "publishedAt": "Fri, 18 Dec 2026 09:37:28 +0900",
+      "source": "한국경제"
+    },
+    {
+      "id": "evidence-004",
+      "title": "美 반도체주 폭등에 환호했는데…삼전닉스 주가 왜 주춤하나",
+      "url": "https://www.hankyung.com/article/2026121880586",
+      "publishedAt": "Fri, 18 Dec 2026 09:27:00 +0900",
+      "source": "한국경제"
+    },
+    {
+      "id": "evidence-005",
+      "title": "코스피, 마이크론 주주환원 실망에 보합권…삼전닉스 1%대↓",
+      "url": "https://www.hankyung.com/article/2026121880237",
+      "publishedAt": "Fri, 18 Dec 2026 09:17:57 +0900",
+      "source": "한국경제"
+    },
+    {
+      "id": "evidence-006",
+      "title": "다비오, 코스닥 상장 첫날 장 초반 70%대 급등",
+      "url": "https://www.hankyung.com/article/2026121879886",
+      "publishedAt": "Fri, 18 Dec 2026 09:10:51 +0900",
+      "source": "한국경제"
+    }
+  ]
+}
