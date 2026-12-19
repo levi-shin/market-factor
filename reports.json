@@ -1,6 +1,15 @@
 [
   {
     "type": "weekly",
+    "id": "2026-W51",
+    "path": "reports/2026-W51.html",
+    "title": "주간 마켓 리포트",
+    "dateRange": "2026-12-14 ~ 2026-12-18",
+    "headline": "이번 주는 엔비디아가 +8.03%로 가장 크게 흔들렸습니다",
+    "generatedAt": "2026-12-19T11:20:05.940748+09:00"
+  },
+  {
+    "type": "weekly",
     "id": "2026-W50",
     "path": "reports/2026-W50.html",
     "title": "주간 마켓 리포트",
