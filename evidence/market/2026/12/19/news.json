@@ -1,0 +1,48 @@
+{
+  "date": "2026-12-19",
+  "domain": "market",
+  "sources": [
+    {
+      "id": "evidence-001",
+      "title": "\"저력 믿는다\"…내년 580조 최대 영업익 딛고 53만전자 갈까 [강경주의 테크X]",
+      "url": "https://www.hankyung.com/article/2026121885806",
+      "publishedAt": "Sat, 19 Dec 2026 09:30:02 +0900",
+      "source": "한국경제"
+    },
+    {
+      "id": "evidence-002",
+      "title": "야데니 \"바닥 찾았다\"…산타 랠리에 'FOMO' 가세 [김현석의 월스트리트나우]",
+      "url": "https://www.hankyung.com/article/202612199903i",
+      "publishedAt": "Sat, 19 Dec 2026 08:39:03 +0900",
+      "source": "한국경제"
+    },
+    {
+      "id": "evidence-003",
+      "title": "뉴욕증시 사흘 연속 상승…기술주 반등에 나스닥 1.9%↑[뉴욕증시 브리핑]",
+      "url": "https://www.hankyung.com/article/2026121999507",
+      "publishedAt": "Sat, 19 Dec 2026 08:05:04 +0900",
+      "source": "한국경제"
+    },
+    {
+      "id": "evidence-004",
+      "title": "로보틱스 프리미엄 사라진 현대차그룹… \"상반기 방어, 하반기 피지컬 AI 공략\"",
+      "url": "https://www.hankyung.com/article/202612189145i",
+      "publishedAt": "Sat, 19 Dec 2026 08:00:04 +0900",
+      "source": "한국경제"
+    },
+    {
+      "id": "evidence-005",
+      "title": "\"코스피 5000 밑이면 안 살 이유 없다...내년엔 홈런보다 안타 노려야\"",
+      "url": "https://www.hankyung.com/article/202612176918i",
+      "publishedAt": "Sat, 19 Dec 2026 07:45:33 +0900",
+      "source": "한국경제"
+    },
+    {
+      "id": "evidence-006",
+      "title": "최고 90% 넘는 반도체 이익률…대형 5사 비교해보니",
+      "url": "https://www.hankyung.com/article/202612189231i",
+      "publishedAt": "Sat, 19 Dec 2026 07:00:01 +0900",
+      "source": "한국경제"
+    }
+  ]
+}
