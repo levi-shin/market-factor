@@ -4,9 +4,44 @@
   "sources": [
     {
       "id": "evidence-001",
-      "title": "글로벌 증시 및 금융 시장 주요 뉴스 수집 중",
-      "url": null,
-      "publishedAt": null,
+      "title": "주가 부진에 M&A 꿈틀…증시 소외株에 꽂힌 기업·PEF",
+      "url": "https://www.hankyung.com/article/202612238063i",
+      "publishedAt": "Wed, 23 Dec 2026 14:50:24 +0900",
+      "source": "한국경제"
+    },
+    {
+      "id": "evidence-002",
+      "title": "계열사 덕에 곳간 채우는 LG…자사주 더 사들일 여력 커진다",
+      "url": "https://www.hankyung.com/article/202612238075i",
+      "publishedAt": "Wed, 23 Dec 2026 14:49:53 +0900",
+      "source": "한국경제"
+    },
+    {
+      "id": "evidence-003",
+      "title": "[오후시황]외국인 다시 '매도' 전환, 기관이 받아내…LS에코에너지 '상한가'",
+      "url": "https://www.hankyung.com/article/202612237953i",
+      "publishedAt": "Wed, 23 Dec 2026 14:14:47 +0900",
+      "source": "한국경제"
+    },
+    {
+      "id": "evidence-004",
+      "title": "2027년 증시, 버블의 마지막 기회와 가장 큰 위험",
+      "url": "https://www.hankyung.com/article/202612189249i",
+      "publishedAt": "Wed, 23 Dec 2026 14:01:35 +0900",
+      "source": "한국경제"
+    },
+    {
+      "id": "evidence-005",
+      "title": "\"CJ대한통운 주식 두배 된다\" 택배업계 수익성 회복 기대 이유는?",
+      "url": "https://www.hankyung.com/article/202612237553i",
+      "publishedAt": "Wed, 23 Dec 2026 11:28:57 +0900",
+      "source": "한국경제"
+    },
+    {
+      "id": "evidence-006",
+      "title": "[오전시황]12일만에 돌아온 외국인…한은→세종 이전발표 후 계룡건설 급등",
+      "url": "https://www.hankyung.com/article/202612237533i",
+      "publishedAt": "Wed, 23 Dec 2026 11:15:59 +0900",
       "source": "한국경제"
     }
   ]
