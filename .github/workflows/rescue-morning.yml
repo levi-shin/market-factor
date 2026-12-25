@@ -1,0 +1,81 @@
+# 아침 브리핑 미실행 구조
+#
+# daily.yml의 schedule이 하루 종일 안 돌 때(2026-12-14: 슬롯 0회)를 대비한다.
+# GitHub schedule만으로는 전면 누락을 막을 수 없으므로,
+# 이 워크플로는 외부 크론(cron-job.org 등)이 workflow_dispatch로 때리는 게 본체다.
+# 아래 schedule은 "혹시라도 남는 마지막 기회"용이며 보장되지 않는다.
+name: Rescue Morning
+
+on:
+  schedule:
+    # 월~토 KST 09:45 / 12:55 / 15:50 — daily 창 안·장마감 직전
+    - cron: "45 0 * * 1-6"   # 09:45 KST
+    - cron: "55 3 * * 1-6"   # 12:55 KST
+    - cron: "50 6 * * 1-6"   # 15:50 KST
+  workflow_dispatch:
+
+concurrency:
+  group: market-briefing-rescue-morning
+  cancel-in-progress: false
+
+permissions:
+  contents: write
+
+jobs:
+  rescue:
+    runs-on: ubuntu-latest
+    timeout-minutes: 25
+    steps:
+      - uses: actions/checkout@v5
+
+      - uses: actions/setup-python@v6
+        with:
+          python-version: "3.12"
+
+      - name: Rescue morning if missing
+        env:
+          OPENAI_API_KEY: ${{ secrets.OPENAI_API_KEY }}
+          OPENAI_MODEL: ${{ secrets.OPENAI_MODEL }}
+          OPENAI_REASONING_EFFORT: ${{ secrets.OPENAI_REASONING_EFFORT }}
+          GEMINI_API_KEY: ${{ secrets.GEMINI_API_KEY }}
+          GEMINI_MODEL: ${{ secrets.GEMINI_MODEL }}
+          SLACK_WEBHOOK_URL: ${{ secrets.SLACK_WEBHOOK_URL }}
+          SITE_BASE_URL: ${{ secrets.SITE_BASE_URL }}
+        run: python lambda_function.py --mode rescue-morning
+
+      - name: Commit updated data
+        if: always()
+        run: |
+          git config user.name "github-actions[bot]"
+          git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
+          for p in briefings.json history.json series.json reports.json raw analysis evidence metadata reports; do
+            if [ -e "$p" ]; then
+              git add -A "$p"
+            fi
+          done
+          if git diff --staged --quiet; then
+            echo "No data changes to commit"
+            exit 0
+          fi
+          git commit -m "chore: rescue morning briefing"
+          git fetch origin "${{ github.ref_name }}"
+          if ! git pull --rebase --autostash origin "${{ github.ref_name }}"; then
+            echo "rebase conflict — preferring this run's briefing artifacts"
+            for p in briefings.json history.json series.json reports.json; do
+              if [ -f "$p" ]; then
+                git checkout --theirs -- "$p" || true
+                git add -- "$p" || true
+              fi
+            done
+            for p in raw analysis evidence metadata reports; do
+              if [ -e "$p" ]; then
+                git checkout --theirs -- "$p" || true
+                git add -A -- "$p" || true
+              fi
+            done
+            GIT_EDITOR=true git rebase --continue || {
+              git rebase --abort || true
+              git pull --no-rebase --autostash -X ours origin "${{ github.ref_name }}" || true
+            }
+          fi
+          git push origin "HEAD:${{ github.ref_name }}"

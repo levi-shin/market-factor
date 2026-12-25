@@ -3340,6 +3340,28 @@ AUTO_SESSION_WINDOWS = {
 }
 
 
+def run_rescue_morning():
+    """스케줄 누락 대비: 오늘 아침이 아직 published가 아니면 Slack 경고 후 실행.
+
+    GitHub Actions `schedule`이 하루 종일 안 돌 때(2026-12-14 관측)를 위한
+    구조 진입점. 이미 published면 아무 것도 하지 않는다.
+    """
+    if is_analysis_already_published("morning"):
+        logger.info("구조: 오늘 아침 이미 published — 생략")
+        return {"statusCode": 200, "body": "Morning already published"}
+
+    logger.warning("구조: 오늘 아침 unpublished — Slack 경고 후 아침 브리핑 실행")
+    try:
+        send_slack(
+            "⚠️ 아침 브리핑이 스케줄에서 누락된 것 같아 *지금 구조 실행*합니다.\n"
+            "(GitHub Actions schedule 미발화 시 외부 크론/수동 구조용)"
+        )
+    except Exception as e:
+        logger.warning(f"구조 경고 Slack 실패(본실행은 계속): {e}")
+
+    return lambda_handler({"send_notification": True}, None)
+
+
 def resolve_auto_session(now=None):
     """지금 실행해야 할 세션을 반환. 없으면 (None, False).
 
@@ -3794,11 +3816,15 @@ def main():
     parser = argparse.ArgumentParser(description="Market briefing runner (GitHub Actions)")
     parser.add_argument(
         "--mode",
-        choices=["auto", "daily", "weekly", "monthly", "reanalyze", "backfill-pct"],
+        choices=[
+            "auto", "daily", "weekly", "monthly",
+            "reanalyze", "backfill-pct", "rescue-morning",
+        ],
         default="daily",
         help="auto=KST 시각으로 세션 자동 판별, daily=아침/장마감, "
              "weekly=주간, monthly=월간, reanalyze=오늘 AI만 재생성, "
-             "backfill-pct=과거 가짜 0% 등락 복구",
+             "backfill-pct=과거 가짜 0% 등락 복구, "
+             "rescue-morning=아침 미실행 시 Slack 경고 후 재실행",
     )
     parser.add_argument(
         "--send-notification",
@@ -3832,6 +3858,11 @@ def main():
 
     if args.mode == "backfill-pct":
         result = run_backfill_fake_flat_pct()
+        logger.info(f"실행 완료: {result}")
+        return result
+
+    if args.mode == "rescue-morning":
+        result = run_rescue_morning()
         logger.info(f"실행 완료: {result}")
         return result
 

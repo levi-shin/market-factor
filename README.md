@@ -12,7 +12,7 @@
 - `reports.json` — 주간·월간 리포트 목록 (대시보드가 읽음)
 - `reports/` — 주간·월간 HTML 리포트
 - `raw/` · `analysis/` · `evidence/` · `metadata/` — 일자별 상세 데이터
-- `.github/workflows/` — 아침 / 장마감 / 주간 / 월간 / 재분석 스케줄
+- `.github/workflows/` — 아침 / 장마감 / 주간 / 월간 / 재분석 / 아침 미실행 구조
 - `CHANGELOG.md` — 변경 이력
 
 ## 스케줄 (Asia/Seoul)
@@ -20,6 +20,7 @@
 | Workflow | 대상 | 실행 |
 |----------|------|------|
 | `daily.yml` | 아침 + 장마감 | `--mode auto` (시각으로 세션 판별) |
+| `rescue-morning.yml` | 아침 미실행 구조 | `--mode rescue-morning` |
 | `weekly.yml` | 토요일 오전 | `--mode weekly --skip-if-done` |
 | `monthly.yml` | 매달 1일 오전 | `--mode monthly --skip-if-done` |
 | `reanalyze.yml` | 수동 | `--mode reanalyze` |
@@ -67,14 +68,31 @@ AI가 실패한 날은 metadata가 기록되지 않으므로 남은 슬롯이 �
 수동 실행(`workflow_dispatch`)은 `session` 입력으로 `auto` / `morning` / `close`를 고를 수 있고,
 `morning`·`close`를 직접 지정하면 중복 검사를 무시하고 강제 실행합니다.
 
-### 남아 있는 한계
+### 남아 있는 한계 · 아침 미실행 구조
 
-창을 촘촘하게 깔아도 GitHub `schedule` 자체의 **지연**은 없앨 수 없습니다.
-슬롯 누락은 메꿔지지만, 07:30 브리핑이 09:11에 도착하는 건 그대로입니다.
-정시성이 필요하면 외부에서 `workflow_dispatch`를 호출하는 시계가 필요합니다.
-(EventBridge로 구현했다가 운영 부담이 커서 걷어냈습니다 — `CHANGELOG.md` 0.7.0 참고)
+창을 촘촘하게 깔아도 GitHub `schedule` 자체의 **지연·전면 누락**은 없앨 수 없습니다.
+(2026-12-14: Daily Briefing 슬롯이 하루 종일 0회 — Azure/Actions 쪽과 무관하게 schedule 미발화)
 
-당장 급하면 Actions → Daily Briefing → Run workflow로 수동 실행하면 됩니다.
+그래서 `rescue-morning.yml`을 둡니다.
+
+- 오늘 아침이 아직 `published`가 아니면 Slack에 누락 경고를 보낸 뒤 아침 브리핑을 실행
+- 이미 돌았으면 아무 것도 안 함 (중복 알림 없음)
+- GitHub schedule 백업 슬롯(09:45 / 12:55 / 15:50 KST)도 있지만 **보장되지 않음**
+
+**권장:** 무료 외부 크론(cron-job.org 등)이 매일 09:00·12:00 KST에
+`Rescue Morning`의 `workflow_dispatch`를 호출하게 하세요.
+(EventBridge는 운영 부담으로 제거됨 — `CHANGELOG.md` 0.7.0)
+
+```bash
+# GitHub fine-grained PAT: Actions=Read and write, Contents=Read
+curl -sS -X POST \
+  -H "Authorization: Bearer $GH_PAT" \
+  -H "Accept: application/vnd.github+json" \
+  https://api.github.com/repos/levi-shin/market-factor/actions/workflows/rescue-morning.yml/dispatches \
+  -d '{"ref":"main"}'
+```
+
+당장 급하면 Actions → **Rescue Morning** 또는 Daily Briefing → Run workflow로 수동 실행하면 됩니다.
 
 ## GitHub Secrets
 
