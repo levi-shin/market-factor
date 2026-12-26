@@ -1,0 +1,48 @@
+{
+  "date": "2026-12-26",
+  "domain": "market",
+  "sources": [
+    {
+      "id": "evidence-001",
+      "title": "조선주 리레이팅은 '상선 밖'에서… 엔진·FDC·MASGA가 열쇠",
+      "url": "https://www.hankyung.com/article/202612252257i",
+      "publishedAt": "Sat, 26 Dec 2026 09:00:08 +0900",
+      "source": "한국경제"
+    },
+    {
+      "id": "evidence-002",
+      "title": "트럼프 '칩 통제법' 서명에 삼성전자 배당락까지[다음주 주요변수 미리보기]",
+      "url": "https://www.hankyung.com/article/202612252526i",
+      "publishedAt": "Sat, 26 Dec 2026 09:00:03 +0900",
+      "source": "한국경제"
+    },
+    {
+      "id": "evidence-003",
+      "title": "“신학기 맞아 대목\" 교과서 납품하는 아이스크림미디어 주목",
+      "url": "https://www.hankyung.com/article/202612241116i",
+      "publishedAt": "Sat, 26 Dec 2026 08:30:01 +0900",
+      "source": "한국경제"
+    },
+    {
+      "id": "evidence-004",
+      "title": "\"현대차·2차전지, 미워도 다시 한 번?\"…고수들은 '○○○' 풀베팅 [액티브 ETF로 보는 최신 트렌드]",
+      "url": "https://www.hankyung.com/article/202612241290i",
+      "publishedAt": "Sat, 26 Dec 2026 08:00:06 +0900",
+      "source": "한국경제"
+    },
+    {
+      "id": "evidence-005",
+      "title": "말 한마디에도 밤잠 설치더니…삭발한 '한은맨' 국회 뒤집나 [여의도는 지금]",
+      "url": "https://www.hankyung.com/article/202612252503i",
+      "publishedAt": "Sat, 26 Dec 2026 08:00:06 +0900",
+      "source": "한국경제"
+    },
+    {
+      "id": "evidence-006",
+      "title": "\"아직 시간 남았어요\"…연말정산서 '최대 198만원' 절세하려면",
+      "url": "https://www.hankyung.com/article/202612240794i",
+      "publishedAt": "Sat, 26 Dec 2026 08:00:02 +0900",
+      "source": "한국경제"
+    }
+  ]
+}
